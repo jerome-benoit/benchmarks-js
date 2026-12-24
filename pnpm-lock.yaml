@@ -207,8 +207,8 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0
       ramda:
-        specifier: ^0.32.0
-        version: 0.32.0
+        specifier: ^0.33.0
+        version: 0.33.0
       remeda:
         specifier: ^2.62.4
         version: 2.62.4
@@ -235,8 +235,8 @@ importers:
         specifier: 10.17.0
         version: 10.17.0(jiti@2.7.0)
       eslint-plugin-jsdoc:
-        specifier: 65.8.6
-        version: 65.8.6(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
+        specifier: 65.9.0
+        version: 65.9.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       eslint-plugin-perfectionist:
         specifier: 5.14.0
         version: 5.14.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
@@ -244,8 +244,8 @@ importers:
         specifier: 9.1.7
         version: 9.1.7
       lint-staged:
-        specifier: 17.7.0
-        version: 17.7.0
+        specifier: 17.7.1
+        version: 17.7.1
       neostandard:
         specifier: 0.14.2
         version: 0.14.2(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
@@ -439,8 +439,8 @@ packages:
     resolution: {integrity: sha512-K8M2b2ixqOiF5B+qYJIWIznFtvbD8biX2mj31pXmXAaTRUUd2x6anAFZk4GVGXz7sX9tOkx+z6TaQc/paeVCeg==}
     engines: {node: ^22.16.0 || >=24.0.0}
 
-  '@es-joy/jsdoccomment@1.2.11':
-    resolution: {integrity: sha512-uvX3jZu6b31M7Qhzi3AufzuGze4X59cf6BkzILr49v9h58TNpC1ZcT8uTNMQEg/RiP43Q96NX9yoEJ2W1W5qnA==}
+  '@es-joy/jsdoccomment@1.2.14':
+    resolution: {integrity: sha512-xgrHwTWw44XS2vGr8ED2JIebSm+F7L8xeWwN4q1x4OgA5yJSoIkzyg/fg1dJfYEn3cnDtBUgd0sS8YITegsBFA==}
     engines: {node: ^22.22.2 || >=24.15.0}
 
   '@es-joy/resolve.exports@1.2.0':
@@ -763,8 +763,8 @@ packages:
     peerDependencies:
       eslint: '>=8'
 
-  eslint-plugin-jsdoc@65.8.6:
-    resolution: {integrity: sha512-mLoMeuAm4bPEQDBTJrQjN0naWefxQ5fpAlDT+4fV3JSnOxRfmTFT//k4u+mVMrwbYSyDQFefhLSjtlsvfLuQPQ==}
+  eslint-plugin-jsdoc@65.9.0:
+    resolution: {integrity: sha512-L/9CUEHoGkYS8HA+nwFJ17YFxJ5bmsBHMN1gAn75rB8ZPRHHXkSzKz/I1Su0GomnU3a7NPI7QpZep7vGH8ODtg==}
     engines: {node: ^22.22.2 || >=24.15.0}
     peerDependencies:
       eslint: ^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0
@@ -1039,8 +1039,8 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  lint-staged@17.7.0:
-    resolution: {integrity: sha512-Sd6NxkMgy7tSRicpCTSUWxnE6gIdAdaZvHGqo/AVlhkosx5YbN+TGAY5Vz8qMn/4KKTceXRQidrkYd6paMybRw==}
+  lint-staged@17.7.1:
+    resolution: {integrity: sha512-JdwpDBcnWeHQY1XLVQVErxcpt5ty2s0u4gAEQ36n8GuJIa32R6w9FDg6uRJlPHt9jPigKHpM/TQkpWqkTvxj5Q==}
     engines: {node: '>=22.22.1'}
     hasBin: true
 
@@ -1171,8 +1171,8 @@ packages:
     resolution: {integrity: sha512-+Owyggi9IxT1ePKGafcI87ubSmxol6smwJ+RAHDQlx9+9cPwFWDiKFFCPuWhr9ignlGpZ9vDQLw67N4dcTVFEA==}
     engines: {node: '>=20'}
 
-  ramda@0.32.0:
-    resolution: {integrity: sha512-GQWAHhxhxWBWA8oIBr1XahFVjQ9Fic6MK9ikijfd4TZHfE2+urfk+irVlR5VOn48uwMgM+loRRBJd6Yjsbc0zQ==}
+  ramda@0.33.0:
+    resolution: {integrity: sha512-WultcBY4h+p2kYkFL7Ls6aWvJQHbS7jgU7bAqoVZcw0wkt3UaYsnBTJGu4HCAi38h0Qn9g3zP3kor3YnqazanA==}
 
   read-package-json-fast@6.0.0:
     resolution: {integrity: sha512-PNaGjoCnw9DBA2Kl8D+8po957z778q/HOPuY2u3Bkw/JO3eC8MDx7jn/PgMtSgpcBbs+6UOjDbwReGpXmRvs0g==}
@@ -1541,7 +1541,7 @@ snapshots:
     dependencies:
       '@es-joy/estraverse': 7.1.1
       '@es-joy/esutils': 3.0.0
-      '@es-joy/jsdoccomment': 1.2.11
+      '@es-joy/jsdoccomment': 1.2.14
       '@types/estree': 1.0.11
       esprima: 4.0.1
       optionator: 0.9.4
@@ -1554,7 +1554,7 @@ snapshots:
     dependencies:
       '@types/estree': 1.0.11
 
-  '@es-joy/jsdoccomment@1.2.11':
+  '@es-joy/jsdoccomment@1.2.14':
     dependencies:
       '@types/estree': 1.0.11
       '@typescript-eslint/types': 8.74.0
@@ -1874,10 +1874,10 @@ snapshots:
       eslint: 10.17.0(jiti@2.7.0)
       eslint-compat-utils: 0.5.1(eslint@10.17.0(jiti@2.7.0))
 
-  eslint-plugin-jsdoc@65.8.6(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3):
+  eslint-plugin-jsdoc@65.9.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3):
     dependencies:
       '@es-joy/escodegen': 5.0.1
-      '@es-joy/jsdoccomment': 1.2.11
+      '@es-joy/jsdoccomment': 1.2.14
       '@es-joy/resolve.exports': 1.2.0
       '@typescript-eslint/utils': 8.74.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       are-docs-informative: 0.1.2
@@ -2146,7 +2146,7 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  lint-staged@17.7.0:
+  lint-staged@17.7.1:
     dependencies:
       picomatch: 4.0.7
       string-argv: 0.4.0
@@ -2274,7 +2274,7 @@ snapshots:
     dependencies:
       hookified: 2.2.0
 
-  ramda@0.32.0: {}
+  ramda@0.33.0: {}
 
   read-package-json-fast@6.0.0:
     dependencies:
